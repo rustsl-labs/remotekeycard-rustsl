@@ -1,0 +1,19 @@
+[package]
+name = "remotekeycard"
+version = "3.5.0"
+edition = "2021"
+authors = ["TryPr0x"]
+description = "Keycards work from the inventory, without holding them"
+repository = "https://github.com/rustsl-labs/remotekeycard-rustsl"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+sl-plugin = { git = "https://github.com/rustsl-labs/rust-sl", tag = "v1.3.0" }
+# For the derives of the config.
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+postcard = { version = "1", default-features = false, features = ["use-std"] }
