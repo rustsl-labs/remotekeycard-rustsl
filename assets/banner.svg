@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <title>RemoteKeycard: keycards work from the inventory</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C0E11"/>
+      <stop offset="1" stop-color="#191C22"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.8" cy="0.5" r="0.4">
+      <stop offset="0" stop-color="#E8622C" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#E8622C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F07A45"/>
+      <stop offset="1" stop-color="#C94A18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#glow)"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="84" y="156" font-size="76" font-weight="700" fill="#F3F1EC">Remote<tspan fill="#E8622C">Keycard</tspan></text>
+    <text x="88" y="206" font-size="28" fill="#A9AFB8">Keycards work from your inventory.</text>
+    <text x="88" y="246" font-size="20" fill="#6F7680">A plugin for rust-sl, written in Rust</text>
+  </g>
+
+  <!-- the card -->
+  <g transform="translate(790 104) rotate(-8 95 60)">
+    <rect width="190" height="120" rx="12" fill="url(#card)"/>
+    <rect y="18" width="190" height="20" fill="#0E1013" opacity="0.55"/>
+    <rect x="16" y="54" width="42" height="48" rx="5" fill="#F3F1EC" opacity="0.92"/>
+    <circle cx="37" cy="70" r="8" fill="#C94A18"/>
+    <path d="M23 98a14 14 0 0 1 28 0z" fill="#C94A18"/>
+    <g fill="#F3F1EC">
+      <rect x="72" y="56" width="92" height="8" rx="4" opacity="0.92"/>
+      <rect x="72" y="74" width="64" height="8" rx="4" opacity="0.6"/>
+      <rect x="72" y="92" width="78" height="8" rx="4" opacity="0.6"/>
+    </g>
+  </g>
+
+  <!-- the signal -->
+  <g fill="none" stroke="#E8622C" stroke-width="7" stroke-linecap="round">
+    <path d="M1010 138a34 34 0 0 1 0 44"/>
+    <path d="M1030 120a62 62 0 0 1 0 80" opacity="0.65"/>
+    <path d="M1050 102a90 90 0 0 1 0 116" opacity="0.35"/>
+  </g>
+
+  <!-- the reader -->
+  <g transform="translate(1106 86)">
+    <rect width="96" height="148" rx="14" fill="#20242B" stroke="#3A4049" stroke-width="3"/>
+    <rect x="16" y="18" width="64" height="42" rx="6" fill="#0E1013"/>
+    <path d="M36 39l9 9 17-18" fill="none" stroke="#4CC38A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#3A4049">
+      <rect x="16" y="76" width="64" height="8" rx="4"/>
+      <rect x="16" y="94" width="64" height="8" rx="4"/>
+      <rect x="16" y="112" width="40" height="8" rx="4"/>
+    </g>
+    <circle cx="74" cy="124" r="7" fill="#4CC38A"/>
+  </g>
+</svg>
