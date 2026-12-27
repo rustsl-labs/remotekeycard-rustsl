@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rustsl-labs/remotekeycard-rustsl/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/release-v3.5.0-E8622C?style=flat"></a>
+  <a href="https://github.com/rustsl-labs/remotekeycard-rustsl/releases/latest"><img alt="Latest release" src="assets/badges/release.svg"></a>
   <a href="https://github.com/rustsl-labs/remotekeycard-rustsl/actions/workflows/build.yml"><img alt="Build" src="https://github.com/rustsl-labs/remotekeycard-rustsl/actions/workflows/build.yml/badge.svg"></a>
-  <a href="https://github.com/rustsl-labs/rust-sl"><img alt="rust-sl 1.3.0 or newer" src="https://img.shields.io/badge/rust--sl-1.3.0%2B-2B2F36?style=flat"></a>
-  <img alt="Made in Brazil" src="https://img.shields.io/badge/made%20in-Brazil%20%F0%9F%87%A7%F0%9F%87%B7-009C3B?style=flat&labelColor=FFDF00">
+  <a href="https://github.com/rustsl-labs/rust-sl"><img alt="rust-sl 1.3.0 or newer" src="assets/badges/rust-sl.svg"></a>
+  <img alt="Made in Brazil" src="assets/badges/made-in-brazil.svg">
 </p>
 
 Got the right keycard in your inventory? The door opens. No more digging for it while SCP-173 is
